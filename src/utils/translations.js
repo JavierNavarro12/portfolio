@@ -28,8 +28,10 @@ export const translations = {
       company: "Nubium Solutions",
       period: "Nov 2025 — Actualidad",
       items: [
-        "Asistente de IA con la API de Claude integrado en Dolibarr: rellena registros a partir de documentos y fotos. En producción en 8 ERPs de clientes.",
-        "Más de 25 módulos a medida: facturación electrónica, control horario con PWA y geofencing, WhatsApp Business con IA y tickets con análisis por IA.",
+        "Asistente de IA con la API de Claude integrado en Dolibarr: rellena registros a partir de documentos y fotos. En producción en 7 ERPs de clientes.",
+        "NubiumScan: lector de facturas y nóminas con IA que genera el asiento contable cuadrado al céntimo y lo exporta a 5 programas de contabilidad.",
+        "Automatización de contenido para redes con IA: Claude propone las piezas, se monta el vídeo con FFmpeg y se programa (130 vídeos en 33 días).",
+        "Más de 50 módulos a medida: facturación electrónica, control horario con PWA y geofencing, WhatsApp Business con IA y tickets con análisis por IA.",
         "Soluciones sectoriales: libro registro de instalaciones frigoríficas, portal de trámites con firma sobre PDF y trazabilidad alimentaria con QR.",
         "Despliegue automatizado en 30 instancias de producción, administración de servidores VPS y resolución de un incidente de malware con unas 100 webs limpiadas."
       ],
@@ -91,8 +93,10 @@ export const translations = {
       company: "Nubium Solutions",
       period: "Nov 2025 — Present",
       items: [
-        "AI assistant built on the Claude API inside Dolibarr: fills in records from documents and photos. In production in 8 client ERPs.",
-        "25+ custom modules: e-invoicing, time tracking with PWA and geofencing, WhatsApp Business with AI, and tickets with AI analysis.",
+        "AI assistant built on the Claude API inside Dolibarr: fills in records from documents and photos. In production in 7 client ERPs.",
+        "NubiumScan: AI reader for invoices and payslips that builds balanced accounting entries and exports them to 5 accounting tools.",
+        "AI content automation for social media: Claude plans the pieces, FFmpeg edits the video and it gets scheduled (130 videos in 33 days).",
+        "50+ custom modules: e-invoicing, time tracking with PWA and geofencing, WhatsApp Business with AI, and tickets with AI analysis.",
         "Industry solutions: refrigeration installation logbook, procedures portal with signatures on PDF, and food traceability with QR codes.",
         "Automated deployment to 30 production instances, VPS administration, and resolution of a malware incident with around 100 websites cleaned."
       ],
