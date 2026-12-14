@@ -9,8 +9,8 @@ const proyectos = [
       id: 10,
       titulo: { es: "Taidlix", en: "Taidlix" },
       descripcion: {
-        es: "Plataforma SaaS de gestión y analítica de redes sociales. Conexión de cuentas vía OAuth, publicación programada con vídeo hasta 4K, inbox unificado, generación de contenido con IA, informes PDF con análisis redactado por IA y análisis de competencia para Facebook, Instagram, TikTok y LinkedIn, sobre infraestructura propia con backups externos y cumplimiento RGPD.",
-        en: "SaaS platform for social media management and analytics. OAuth account connection, scheduled publishing with up to 4K video, unified inbox, AI content generation, PDF reports with AI-written insights, and competitor analysis for Facebook, Instagram, TikTok, and LinkedIn, running on custom infrastructure with off-site backups and GDPR compliance."
+        es: "Plataforma SaaS de gestión y analítica de redes sociales. Conexión de cuentas vía OAuth, publicación programada con vídeo hasta 4K, inbox unificado, generación de contenido con IA, informes PDF con análisis redactado por IA, análisis de competencia y Meta Ads: un asistente con IA propone la campaña (objetivo, segmentación y textos), la crea por la Marketing API en pausa para revisarla y mide gasto, CPC y CTR por anuncio. Para Facebook, Instagram, TikTok, LinkedIn, Threads y Google Business, sobre infraestructura propia con backups externos y cumplimiento RGPD.",
+        en: "SaaS platform for social media management and analytics. OAuth account connection, scheduled publishing with up to 4K video, unified inbox, AI content generation, PDF reports with AI-written insights, competitor analysis, and Meta Ads: an AI assistant drafts the campaign (objective, targeting, and copy), creates it through the Marketing API as paused for review, and tracks spend, CPC, and CTR per ad. For Facebook, Instagram, TikTok, LinkedIn, Threads, and Google Business, running on custom infrastructure with off-site backups and GDPR compliance."
       },
       url: "https://taidlix.com",
       previewUrl: "https://taidlix.com",
